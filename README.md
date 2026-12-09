@@ -31,19 +31,19 @@ An interactive **Multi-Agent Path Finding (MAPF)** simulator and REST API built 
 
 ## ScreenShots ##
 
-<img width="895" height="427" alt="image" src="https://github.com/user-attachments/assets/4a727f5e-8a90-47bb-b6fd-f6439c046d5c" />
+
+<p align="center">
+ <img width="895" height="427" alt="image" src="https://github.com/user-attachments/assets/4a727f5e-8a90-47bb-b6fd-f6439c046d5c" />
+  &nbsp; &nbsp; &nbsp; &nbsp;
+  <img width="907" height="438" alt="image" src="https://github.com/user-attachments/assets/7e1c73ee-301c-431e-b594-966909132986" />
+   &nbsp; &nbsp; &nbsp; &nbsp;
+   <img width="917" height="435" alt="image" src="https://github.com/user-attachments/assets/336d075a-e170-4b80-ae85-9def248f246e" />
+</p>
 
 
 
 
 
-<img width="526" height="402" alt="image" src="https://github.com/user-attachments/assets/9c1f2f1b-2d51-4ea7-a379-00fdf3e97b33" />
-
-
-
-
-
-<img width="507" height="392" alt="image" src="https://github.com/user-attachments/assets/5c22d09e-6fa8-4926-893c-11798f251b7c" />
 
 
 
