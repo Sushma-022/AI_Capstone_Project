@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Agent Path Planning</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div>
+            <h1>Multi-Agent Path Planning</h1>
+            <p>Intelligent route planning for multiple autonomous agents</p>
+        </div>
+        <span class="status-badge">● System Online</span>
+    </header>
+
+    <main class="dashboard">
+        <section class="panel grid-panel">
+            <div class="section-heading">
+                <div>
+                    <h2>Environment Grid</h2>
+                    <p>Select start and goal cells for each agent</p>
+                </div>
+                <span class="grid-size">8 × 8 Grid</span>
+            </div>
+
+            <!-- New interactive selection controls -->
+            <div class="selection-panel">
+                <label for="agent-select">Select Agent</label>
+                <select id="agent-select">
+                    <option value="A">Agent A</option>
+                    <option value="B">Agent B</option>
+                </select>
+
+                <label for="position-select">Select Position</label>
+                <select id="position-select">
+                    <option value="start">Start</option>
+                    <option value="goal">Goal</option>
+                </select>
+
+                <p id="selection-instruction" role="status">
+                    Select Agent A's start, then click a free grid cell.
+                </p>
+            </div>
+
+            <div id="grid" class="grid" aria-label="Path planning grid">
+                Loading grid...
+            </div>
+
+            <div class="legend">
+                <span><i class="legend-box agent-a"></i> Agent A</span>
+                <span><i class="legend-box agent-b"></i> Agent B</span>
+                <span><i class="legend-box obstacle"></i> Obstacle</span>
+                <span><i class="legend-box start"></i> Start</span>
+                <span><i class="legend-box goal"></i> Goal</span>
+            </div>
+
+            <div class="controls">
+                <button id="plan-btn">Generate Routes</button>
+                <button id="play-btn" disabled>▶ Play</button>
+                <button id="reset-btn" disabled>↺ Reset</button>
+            </div>
+
+            <p id="message" class="message" role="status">
+                Connecting to planning API...
+            </p>
+        </section>
+
+        <aside class="side-panel">
+            <section class="panel">
+                <h2>Planning Summary</h2>
+
+                <div class="stat">
+                    <span>Agents</span>
+                    <strong id="agent-count">—</strong>
+                </div>
+
+                <div class="stat">
+                    <span>Total Moves</span>
+                    <strong id="total-moves">—</strong>
+                </div>
+
+                <div class="stat">
+                    <span>Detected Conflicts</span>
+                    <strong id="conflict-count">—</strong>
+                </div>
+
+                <div class="stat">
+                    <span>Planning Status</span>
+                    <strong id="planning-status">Loading</strong>
+                </div>
+            </section>
+
+            <section class="panel">
+                <h2>Agent Details</h2>
+                <div id="agent-details">
+                    Waiting for route data...
+                </div>
+            </section>
+        </aside>
+    </main>
+
+    <footer>
+        <p>Multi-Agent Path Planning · A* Search · Conflict Detection</p>
+    </footer>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
